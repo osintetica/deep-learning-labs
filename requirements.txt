@@ -1,0 +1,4 @@
+-r Lab_1/requirements.txt
+-r Lab_2/requirements.txt
+-r Lab_3/requirements.txt
+-r Lab_4/requirements.txt

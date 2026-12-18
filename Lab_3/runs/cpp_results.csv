@@ -1,0 +1,5 @@
+model,val_accuracy,val_loss,seconds
+Dense + Adam,0.591,1.29672549,27.0852748
+Noisy Net + Adam,0.5855,1.22255124,30.8318346
+Noisy Net + Adam (clipnorm),0.592,1.21851627,32.2121985
+Noisy Net + AdamClip,0.5491,1.25578771,27.943523

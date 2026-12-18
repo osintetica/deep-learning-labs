@@ -1,0 +1,19 @@
+# Локальные окружения, SDK и кэши Jupyter
+/.venv/
+/.sdk/
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+.ruff_cache/
+
+# Данные, автоматически загружаемые ноутбуками
+/Lab_3/data/CIFAR-10-C/*.npy
+/Lab_3/data/CIFAR-10-C/*.part
+/Lab_4/data/celeba128_*.npy
+
+# Локальные материалы курса и исходный архив Wine Quality
+/MGTU/
+/dml.pdf
+/lectures2026.pdf
+/wine+quality.zip
+/Ссылки_на_ЛР_одногруппника.txt
